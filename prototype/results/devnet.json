@@ -1,0 +1,89 @@
+{
+  "genesis": "2473533105ada38d0d797e2d67002969a6e9861860771e398e2902577504d155fcabb2661bf2ac33eb3e6fc6a97d9d26d99bf5e281219376702e65ea274df216",
+  "difficulty": 4,
+  "ports": {
+    "a": 55401,
+    "b": 55403,
+    "c": 55405
+  },
+  "a": {
+    "txid": "b0c753cdea7a7e861c6f23232844f74935b35df663c79fec62aff39e5fc2055474f1d39cdaf8085bd9e2862e6308d38fa504a999ddcf25bd3d950133205ca7e7",
+    "value_on_c": 25,
+    "mined_on_b_at_height": 2,
+    "block": "08a884867834115c8e77f1016b912474fc3064fec57cba38c219b5d45e83dc2309a344993d10ee32087ddcfe368b4ce887fe43a2ea34d3869963f247a7ef1658"
+  },
+  "b": {
+    "height_before": 2,
+    "tip_before": "08a884867834115c8e77f1016b912474fc3064fec57cba38c219b5d45e83dc2309a344993d10ee32087ddcfe368b4ce887fe43a2ea34d3869963f247a7ef1658",
+    "height_replayed": 2,
+    "tip_replayed": "08a884867834115c8e77f1016b912474fc3064fec57cba38c219b5d45e83dc2309a344993d10ee32087ddcfe368b4ce887fe43a2ea34d3869963f247a7ef1658",
+    "height_after": 6,
+    "tip_after": "0328b3bbf6459997f98b360db2fc653c0c82a5144633e320c511302c83a19e9ce71a7e8099012335e5e544d2e209a93d5057a45d6f2414fd1dce31ce8d79326f",
+    "blocks_caught_up": 4
+  },
+  "c": {
+    "ancestor_height": 6,
+    "ancestor": "0328b3bbf6459997f98b360db2fc653c0c82a5144633e320c511302c83a19e9ce71a7e8099012335e5e544d2e209a93d5057a45d6f2414fd1dce31ce8d79326f",
+    "a_height": 10,
+    "a_tip": "0f23dba789d527db3ca971f3674bc8ebae9682841ef154d6da4ebef4dddde17fc17db3b9e3b7df845757def634ac8cc3132d39a21716e6a2601c51bce0d4f131",
+    "b_height": 8,
+    "b_tip": "00448d7408b3a556635b6b354a92e774528fbe49188dcd2ce5c72b1781137097f2f384612c91f37c3439add7acb811da2920984223334208fedaf9216eb18fd7",
+    "joined_height": 10,
+    "joined_tip": "0f23dba789d527db3ca971f3674bc8ebae9682841ef154d6da4ebef4dddde17fc17db3b9e3b7df845757def634ac8cc3132d39a21716e6a2601c51bce0d4f131",
+    "orphaned_blocks_on_b": 2,
+    "replacement_blocks_on_b": 4
+  },
+  "d": {
+    "cases": {
+      "garbage": {
+        "status": 400,
+        "reason": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "oversized": {
+        "status": 400,
+        "reason": "request body exceeds size limit"
+      },
+      "bad_proof_of_work": {
+        "status": 400,
+        "reason": "insufficient proof of work"
+      },
+      "missing_output": {
+        "status": 400,
+        "reason": "missing input"
+      }
+    },
+    "oversized_declared_bytes": 33554433,
+    "height_after": 10,
+    "tip_after": "0f23dba789d527db3ca971f3674bc8ebae9682841ef154d6da4ebef4dddde17fc17db3b9e3b7df845757def634ac8cc3132d39a21716e6a2601c51bce0d4f131"
+  },
+  "e": {
+    "heights": {
+      "a": 10,
+      "b": 10,
+      "c": 10
+    },
+    "tips": {
+      "a": "0f23dba789d527db3ca971f3674bc8ebae9682841ef154d6da4ebef4dddde17fc17db3b9e3b7df845757def634ac8cc3132d39a21716e6a2601c51bce0d4f131",
+      "b": "0f23dba789d527db3ca971f3674bc8ebae9682841ef154d6da4ebef4dddde17fc17db3b9e3b7df845757def634ac8cc3132d39a21716e6a2601c51bce0d4f131",
+      "c": "0f23dba789d527db3ca971f3674bc8ebae9682841ef154d6da4ebef4dddde17fc17db3b9e3b7df845757def634ac8cc3132d39a21716e6a2601c51bce0d4f131"
+    },
+    "replayed_without_peers": true,
+    "orphan_tip_replayed_on_b": true
+  },
+  "f": {
+    "height": 10,
+    "dev_fund_received": 5000000000,
+    "canary_pool": 2500000000,
+    "pool_unissued": 0,
+    "canary_algorithms": 8
+  },
+  "g": {
+    "fund": "98a4e6653d94f8b8fb93e34c8a2f8046eaa8864ca8d8f6a4c4f80676a4e910b12019fd1d7aba304aca572050fb927ed653fedf00b55bf23cd3314947fbce217f",
+    "announce": "fdd1586570ee65ba118341e65ff10c7a7a4375eb0ad2030da97ccf92e2e223a6086116256be330d17c52be07e923b5415df51ec2710889a4ccf449c8c1fa99c1",
+    "finalize": "82510ef2c0998086e28b3472bf417852cffe371f7aa1c2cf928c14b2a0a75f309b4ce2471406a80d99858a8fa395caa5fe8088afaec80be68d3f4582b285d934",
+    "value_on_all_three_nodes": 151,
+    "watcher_vetoes": 0,
+    "watcher_height": 18
+  },
+  "elapsed_ms": 26250
+}

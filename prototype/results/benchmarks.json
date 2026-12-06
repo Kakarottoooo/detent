@@ -1,0 +1,315 @@
+{
+  "machine": {
+    "cpu": "AMD Ryzen 9 5900XT 16-Core Processor",
+    "python": "3.12.2",
+    "pqcrypto": "1.0.0",
+    "cryptography": "51.0.1",
+    "pytest": "9.2.0"
+  },
+  "algorithms": {
+    "ecdsa-secp256k1": {
+      "family": "EC",
+      "public_bytes": 33,
+      "secret_bytes": 32,
+      "signature_max_bytes": 72,
+      "signature_size_histogram": {
+        "70": 6,
+        "71": 8,
+        "72": 6
+      },
+      "keygen_runs": 20,
+      "sign_runs": 20,
+      "verify_runs": 20,
+      "keygen_ms_median": 0.3219,
+      "sign_ms_median": 0.97335,
+      "verify_ms_median": 0.32395
+    },
+    "ml-dsa-44": {
+      "family": "LATTICE",
+      "public_bytes": 1312,
+      "secret_bytes": 2560,
+      "signature_max_bytes": 2420,
+      "signature_size_histogram": {
+        "2420": 20
+      },
+      "keygen_runs": 20,
+      "sign_runs": 20,
+      "verify_runs": 20,
+      "keygen_ms_median": 0.0973,
+      "sign_ms_median": 5.46415,
+      "verify_ms_median": 0.09
+    },
+    "ml-dsa-65": {
+      "family": "LATTICE",
+      "public_bytes": 1952,
+      "secret_bytes": 4032,
+      "signature_max_bytes": 3309,
+      "signature_size_histogram": {
+        "3309": 20
+      },
+      "keygen_runs": 20,
+      "sign_runs": 20,
+      "verify_runs": 20,
+      "keygen_ms_median": 0.1679,
+      "sign_ms_median": 7.2034,
+      "verify_ms_median": 0.1456
+    },
+    "slh-dsa-sha2-128s": {
+      "family": "HASH_SHA2",
+      "public_bytes": 32,
+      "secret_bytes": 64,
+      "signature_max_bytes": 7856,
+      "signature_size_histogram": {
+        "7856": 5
+      },
+      "keygen_runs": 20,
+      "sign_runs": 5,
+      "verify_runs": 20,
+      "keygen_ms_median": 32.28785,
+      "sign_ms_median": 248.0453,
+      "verify_ms_median": 0.2519
+    },
+    "slh-dsa-sha2-192s": {
+      "family": "HASH_SHA2",
+      "public_bytes": 48,
+      "secret_bytes": 96,
+      "signature_max_bytes": 16224,
+      "signature_size_histogram": {
+        "16224": 5
+      },
+      "keygen_runs": 20,
+      "sign_runs": 5,
+      "verify_runs": 20,
+      "keygen_ms_median": 48.1758,
+      "sign_ms_median": 536.7484,
+      "verify_ms_median": 0.4729
+    },
+    "slh-dsa-shake-128s": {
+      "family": "HASH_KECCAK",
+      "public_bytes": 32,
+      "secret_bytes": 64,
+      "signature_max_bytes": 7856,
+      "signature_size_histogram": {
+        "7856": 5
+      },
+      "keygen_runs": 20,
+      "sign_runs": 5,
+      "verify_runs": 20,
+      "keygen_ms_median": 97.4885,
+      "sign_ms_median": 750.3866,
+      "verify_ms_median": 0.7473
+    },
+    "slh-dsa-shake-192s": {
+      "family": "HASH_KECCAK",
+      "public_bytes": 48,
+      "secret_bytes": 96,
+      "signature_max_bytes": 16224,
+      "signature_size_histogram": {
+        "16224": 5
+      },
+      "keygen_runs": 20,
+      "sign_runs": 5,
+      "verify_runs": 20,
+      "keygen_ms_median": 146.3886,
+      "sign_ms_median": 1305.5196,
+      "verify_ms_median": 1.015
+    },
+    "ml-dsa-87": {
+      "family": "LATTICE2",
+      "public_bytes": 2592,
+      "secret_bytes": 4896,
+      "signature_max_bytes": 4627,
+      "signature_size_histogram": {
+        "4627": 20
+      },
+      "keygen_runs": 20,
+      "sign_runs": 20,
+      "verify_runs": 20,
+      "keygen_ms_median": 0.2451,
+      "sign_ms_median": 10.1433,
+      "verify_ms_median": 0.23045
+    },
+    "slh-dsa-shake-256s": {
+      "family": "HASH_KECCAK",
+      "public_bytes": 64,
+      "secret_bytes": 128,
+      "signature_max_bytes": 29792,
+      "signature_size_histogram": {
+        "29792": 5
+      },
+      "keygen_runs": 20,
+      "sign_runs": 5,
+      "verify_runs": 20,
+      "keygen_ms_median": 93.07555,
+      "sign_ms_median": 1150.1186,
+      "verify_ms_median": 1.57985
+    },
+    "lamport-blake2b": {
+      "family": "HASH_BLAKE2",
+      "public_bytes": 16384,
+      "secret_bytes": 16384,
+      "signature_max_bytes": 8192,
+      "signature_size_histogram": {
+        "8192": 20
+      },
+      "keygen_runs": 20,
+      "sign_runs": 20,
+      "verify_runs": 20,
+      "keygen_ms_median": 0.3236,
+      "sign_ms_median": 0.04445,
+      "verify_ms_median": 0.1972
+    },
+    "lamport-toy16": {
+      "family": "TOY",
+      "public_bytes": 64,
+      "secret_bytes": 1024,
+      "signature_max_bytes": 512,
+      "signature_size_histogram": {
+        "512": 20
+      },
+      "keygen_runs": 20,
+      "sign_runs": 20,
+      "verify_runs": 20,
+      "keygen_ms_median": 0.0216,
+      "sign_ms_median": 0.00405,
+      "verify_ms_median": 0.01385
+    },
+    "lamport-toy24": {
+      "family": "TOY",
+      "public_bytes": 144,
+      "secret_bytes": 1536,
+      "signature_max_bytes": 768,
+      "signature_size_histogram": {
+        "768": 20
+      },
+      "keygen_runs": 20,
+      "sign_runs": 20,
+      "verify_runs": 20,
+      "keygen_ms_median": 0.03225,
+      "sign_ms_median": 0.0052,
+      "verify_ms_median": 0.0202
+    },
+    "lamport-toy32": {
+      "family": "TOY",
+      "public_bytes": 256,
+      "secret_bytes": 2048,
+      "signature_max_bytes": 1024,
+      "signature_size_histogram": {
+        "1024": 20
+      },
+      "keygen_runs": 20,
+      "sign_runs": 20,
+      "verify_runs": 20,
+      "keygen_ms_median": 0.0427,
+      "sign_ms_median": 0.00625,
+      "verify_ms_median": 0.02665
+    }
+  },
+  "templates": {
+    "single-ec": {
+      "input_count": 1,
+      "output_count": 2,
+      "tx_bytes": 437,
+      "verify_runs": 30,
+      "verify_ms_median": 0.456,
+      "verification_tps_serial": 2192.9824561403507,
+      "block_space_tps_4000000_bytes_600s": 15.255,
+      "utxo_entry_bytes": 193,
+      "committed_output_bytes": 80,
+      "revealed_branch_bytes": 80,
+      "merkle_path_bytes": 2,
+      "merkle_sibling_digest_bytes": 0,
+      "witness_bytes": 90
+    },
+    "single-lattice": {
+      "input_count": 1,
+      "output_count": 2,
+      "tx_bytes": 4060,
+      "verify_runs": 30,
+      "verify_ms_median": 0.21085,
+      "verification_tps_serial": 4742.708086317287,
+      "block_space_tps_4000000_bytes_600s": 1.6416666666666666,
+      "utxo_entry_bytes": 193,
+      "committed_output_bytes": 80,
+      "revealed_branch_bytes": 1354,
+      "merkle_path_bytes": 2,
+      "merkle_sibling_digest_bytes": 0,
+      "witness_bytes": 2439
+    },
+    "hybrid-ec-lattice": {
+      "input_count": 1,
+      "output_count": 2,
+      "tx_bytes": 4208,
+      "verify_runs": 30,
+      "verify_ms_median": 0.6415,
+      "verification_tps_serial": 1558.8464536243182,
+      "block_space_tps_4000000_bytes_600s": 1.5833333333333333,
+      "utxo_entry_bytes": 193,
+      "committed_output_bytes": 80,
+      "revealed_branch_bytes": 1414,
+      "merkle_path_bytes": 2,
+      "merkle_sibling_digest_bytes": 0,
+      "witness_bytes": 2527
+    },
+    "hybrid-lattice-hash": {
+      "input_count": 1,
+      "output_count": 2,
+      "tx_bytes": 11994,
+      "verify_runs": 30,
+      "verify_ms_median": 0.5072,
+      "verification_tps_serial": 1971.608832807571,
+      "block_space_tps_4000000_bytes_600s": 0.555,
+      "utxo_entry_bytes": 193,
+      "committed_output_bytes": 80,
+      "revealed_branch_bytes": 1415,
+      "merkle_path_bytes": 2,
+      "merkle_sibling_digest_bytes": 0,
+      "witness_bytes": 10312
+    },
+    "ratchet-vault-cold": {
+      "input_count": 1,
+      "output_count": 2,
+      "tx_bytes": 57686,
+      "verify_runs": 30,
+      "verify_ms_median": 2.41695,
+      "verification_tps_serial": 413.7445954612218,
+      "block_space_tps_4000000_bytes_600s": 0.115,
+      "utxo_entry_bytes": 193,
+      "committed_output_bytes": 80,
+      "revealed_branch_bytes": 16588,
+      "merkle_path_bytes": 140,
+      "merkle_sibling_digest_bytes": 128,
+      "witness_bytes": 40693
+    },
+    "ratchet-vault-hot-announce": {
+      "input_count": 1,
+      "output_count": 1,
+      "tx_bytes": 12260,
+      "verify_runs": 30,
+      "verify_ms_median": 0.61565,
+      "verification_tps_serial": 1624.2995208316413,
+      "block_space_tps_4000000_bytes_600s": 0.5433333333333333,
+      "utxo_entry_bytes": 193,
+      "committed_output_bytes": 80,
+      "revealed_branch_bytes": 1542,
+      "merkle_path_bytes": 140,
+      "merkle_sibling_digest_bytes": 128,
+      "witness_bytes": 10312
+    },
+    "ratchet-vault-hot-finalize": {
+      "input_count": 1,
+      "output_count": 2,
+      "tx_bytes": 419,
+      "verify_runs": 30,
+      "verify_ms_median": 0.0696,
+      "verification_tps_serial": 14367.816091954024,
+      "block_space_tps_4000000_bytes_600s": 15.91,
+      "utxo_entry_bytes": 468,
+      "committed_output_bytes": 80,
+      "revealed_branch_bytes": 81,
+      "merkle_path_bytes": 71,
+      "merkle_sibling_digest_bytes": 64,
+      "witness_bytes": 2
+    }
+  }
+}

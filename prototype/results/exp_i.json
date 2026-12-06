@@ -1,0 +1,76 @@
+{
+  "toy16_lock": {
+    "attempts": 25820,
+    "toy_prefix_hits": 1,
+    "full_matches": 1,
+    "seconds": 0.7302277999988291,
+    "attacker_keys_tried": 1,
+    "stolen_value": 999
+  },
+  "toy16_sha3_256_lock": {
+    "attempts": 262144,
+    "toy_prefix_hits": 2,
+    "full_matches": 0,
+    "seconds": 7.203983799990965,
+    "prefix_match_spend": "invalid Merkle proof"
+  },
+  "suite_switch": {
+    "old_suite": [
+      "toy16"
+    ],
+    "new_suite": [
+      "toy16",
+      "sha3_256"
+    ],
+    "switch_height": 2,
+    "old_tip_matches": true,
+    "new_utxo_root_matches": true,
+    "tampered_anchor_rejection": "wrong re-anchor",
+    "old_output_spend_height": 3,
+    "old_output_spent_value": 999,
+    "old_lock_retains_original_suite": true
+  },
+  "toy16_lamport_single": {
+    "algorithm": "lamport-toy16",
+    "distinct_targets": 16,
+    "sha256_attempts": 195449,
+    "seconds": 0.1232871999964118,
+    "stolen_value": 999
+  },
+  "toy16_lamport_hybrid": {
+    "algorithm": "lamport-toy16",
+    "distinct_targets": 16,
+    "sha256_attempts": 296378,
+    "seconds": 0.1890179000038188,
+    "verdict": "missing live signature",
+    "unspent_value": 1000
+  },
+  "toy_canary_claims": [
+    {
+      "algorithm": "lamport-toy16",
+      "distinct_targets": 16,
+      "sha256_attempts": 202322,
+      "seconds": 0.12867800000822172,
+      "toy32_before": "ACTIVE",
+      "guards": [
+        "lamport-toy32"
+      ],
+      "claim_height": 2,
+      "claimed_status": "BROKEN",
+      "toy32_next_block": "SUSPECT"
+    },
+    {
+      "algorithm": "lamport-toy24",
+      "distinct_targets": 24,
+      "sha256_attempts": 50154545,
+      "seconds": 31.23426460000337,
+      "toy32_before": "SUSPECT",
+      "guards": [
+        "lamport-toy32"
+      ],
+      "claim_height": 3,
+      "claimed_status": "BROKEN",
+      "toy32_next_block": "SUSPECT"
+    }
+  ]
+}

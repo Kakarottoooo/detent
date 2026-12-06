@@ -1,0 +1,323 @@
+{
+  "rows": [
+    {
+      "policy": "single-ec",
+      "weight_limit": 18000,
+      "measured_utxos": 12,
+      "trigger_height": 1,
+      "measured_blocks": 1,
+      "per_block_transaction_counts": [
+        12
+      ],
+      "per_block_weights": [
+        4704
+      ],
+      "schedule_seconds_600s_blocks": 600,
+      "tx_bytes_median": 357.0,
+      "tx_bytes_max": 358,
+      "construction_seconds_local": 0.012745799991535023,
+      "submission_mining_validation_seconds_local": 0.032203300012042746,
+      "arithmetic_capacity_per_block": 48,
+      "arithmetic_extrapolation": [
+        {
+          "utxos": 50000000,
+          "blocks": 1041667,
+          "days_600s_blocks": 7233.798611111111
+        },
+        {
+          "utxos": 100000000,
+          "blocks": 2083334,
+          "days_600s_blocks": 14467.597222222223
+        },
+        {
+          "utxos": 190000000,
+          "blocks": 3958334,
+          "days_600s_blocks": 27488.430555555555
+        }
+      ]
+    },
+    {
+      "policy": "hybrid-ec-lattice",
+      "weight_limit": 18000,
+      "measured_utxos": 12,
+      "trigger_height": 1,
+      "measured_blocks": 4,
+      "per_block_transaction_counts": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "per_block_weights": [
+        17384,
+        17384,
+        17387,
+        17389
+      ],
+      "schedule_seconds_600s_blocks": 2400,
+      "tx_bytes_median": 5656.5,
+      "tx_bytes_max": 5658,
+      "construction_seconds_local": 0.10950670001329854,
+      "submission_mining_validation_seconds_local": 0.1004139999859035,
+      "arithmetic_capacity_per_block": 3,
+      "arithmetic_extrapolation": [
+        {
+          "utxos": 50000000,
+          "blocks": 16666667,
+          "days_600s_blocks": 115740.74305555556
+        },
+        {
+          "utxos": 100000000,
+          "blocks": 33333334,
+          "days_600s_blocks": 231481.48611111112
+        },
+        {
+          "utxos": 190000000,
+          "blocks": 63333334,
+          "days_600s_blocks": 439814.81944444444
+        }
+      ]
+    },
+    {
+      "policy": "hybrid-lattice-hash",
+      "weight_limit": 18000,
+      "measured_utxos": 12,
+      "trigger_height": 1,
+      "measured_blocks": 12,
+      "per_block_transaction_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "per_block_weights": [
+        13861,
+        13861,
+        13861,
+        13861,
+        13861,
+        13861,
+        13861,
+        13861,
+        13861,
+        13861,
+        13861,
+        13861
+      ],
+      "schedule_seconds_600s_blocks": 7200,
+      "tx_bytes_median": 13445.0,
+      "tx_bytes_max": 13445,
+      "construction_seconds_local": 8.7855031999934,
+      "submission_mining_validation_seconds_local": 0.3022899000206962,
+      "arithmetic_capacity_per_block": 1,
+      "arithmetic_extrapolation": [
+        {
+          "utxos": 50000000,
+          "blocks": 50000000,
+          "days_600s_blocks": 347222.22222222225
+        },
+        {
+          "utxos": 100000000,
+          "blocks": 100000000,
+          "days_600s_blocks": 694444.4444444445
+        },
+        {
+          "utxos": 190000000,
+          "blocks": 190000000,
+          "days_600s_blocks": 1319444.4444444445
+        }
+      ]
+    },
+    {
+      "policy": "vault-migrate",
+      "weight_limit": 18000,
+      "measured_utxos": 12,
+      "trigger_height": 1,
+      "measured_blocks": 1,
+      "per_block_transaction_counts": [
+        12
+      ],
+      "per_block_weights": [
+        4952
+      ],
+      "schedule_seconds_600s_blocks": 600,
+      "tx_bytes_median": 378.0,
+      "tx_bytes_max": 378,
+      "construction_seconds_local": 0.0014384999813046306,
+      "submission_mining_validation_seconds_local": 0.00813399997423403,
+      "arithmetic_capacity_per_block": 46,
+      "arithmetic_extrapolation": [
+        {
+          "utxos": 50000000,
+          "blocks": 1086957,
+          "days_600s_blocks": 7548.3125
+        },
+        {
+          "utxos": 100000000,
+          "blocks": 2173914,
+          "days_600s_blocks": 15096.625
+        },
+        {
+          "utxos": 190000000,
+          "blocks": 4130435,
+          "days_600s_blocks": 28683.57638888889
+        }
+      ]
+    },
+    {
+      "policy": "single-ec",
+      "weight_limit": 4000000,
+      "measured_utxos": 12,
+      "trigger_height": 1,
+      "measured_blocks": 1,
+      "per_block_transaction_counts": [
+        12
+      ],
+      "per_block_weights": [
+        4697
+      ],
+      "schedule_seconds_600s_blocks": 600,
+      "tx_bytes_median": 357.0,
+      "tx_bytes_max": 358,
+      "construction_seconds_local": 0.01317580000613816,
+      "submission_mining_validation_seconds_local": 0.031465800013393164,
+      "arithmetic_capacity_per_block": 11171,
+      "arithmetic_extrapolation": [
+        {
+          "utxos": 50000000,
+          "blocks": 4476,
+          "days_600s_blocks": 31.083333333333332
+        },
+        {
+          "utxos": 100000000,
+          "blocks": 8952,
+          "days_600s_blocks": 62.166666666666664
+        },
+        {
+          "utxos": 190000000,
+          "blocks": 17009,
+          "days_600s_blocks": 118.11805555555556
+        }
+      ]
+    },
+    {
+      "policy": "hybrid-ec-lattice",
+      "weight_limit": 4000000,
+      "measured_utxos": 12,
+      "trigger_height": 1,
+      "measured_blocks": 1,
+      "per_block_transaction_counts": [
+        12
+      ],
+      "per_block_weights": [
+        68297
+      ],
+      "schedule_seconds_600s_blocks": 600,
+      "tx_bytes_median": 5657.0,
+      "tx_bytes_max": 5658,
+      "construction_seconds_local": 0.10659370000939816,
+      "submission_mining_validation_seconds_local": 0.05245060002198443,
+      "arithmetic_capacity_per_block": 706,
+      "arithmetic_extrapolation": [
+        {
+          "utxos": 50000000,
+          "blocks": 70822,
+          "days_600s_blocks": 491.81944444444446
+        },
+        {
+          "utxos": 100000000,
+          "blocks": 141644,
+          "days_600s_blocks": 983.6388888888889
+        },
+        {
+          "utxos": 190000000,
+          "blocks": 269122,
+          "days_600s_blocks": 1868.9027777777778
+        }
+      ]
+    },
+    {
+      "policy": "hybrid-lattice-hash",
+      "weight_limit": 4000000,
+      "measured_utxos": 12,
+      "trigger_height": 1,
+      "measured_blocks": 1,
+      "per_block_transaction_counts": [
+        12
+      ],
+      "per_block_weights": [
+        161756
+      ],
+      "schedule_seconds_600s_blocks": 600,
+      "tx_bytes_median": 13445.0,
+      "tx_bytes_max": 13445,
+      "construction_seconds_local": 8.727044200000819,
+      "submission_mining_validation_seconds_local": 0.06559139999444596,
+      "arithmetic_capacity_per_block": 297,
+      "arithmetic_extrapolation": [
+        {
+          "utxos": 50000000,
+          "blocks": 168351,
+          "days_600s_blocks": 1169.1041666666667
+        },
+        {
+          "utxos": 100000000,
+          "blocks": 336701,
+          "days_600s_blocks": 2338.2013888888887
+        },
+        {
+          "utxos": 190000000,
+          "blocks": 639731,
+          "days_600s_blocks": 4442.576388888889
+        }
+      ]
+    },
+    {
+      "policy": "vault-migrate",
+      "weight_limit": 4000000,
+      "measured_utxos": 12,
+      "trigger_height": 1,
+      "measured_blocks": 1,
+      "per_block_transaction_counts": [
+        12
+      ],
+      "per_block_weights": [
+        4952
+      ],
+      "schedule_seconds_600s_blocks": 600,
+      "tx_bytes_median": 378.0,
+      "tx_bytes_max": 378,
+      "construction_seconds_local": 0.001409899996360764,
+      "submission_mining_validation_seconds_local": 0.008144700026605278,
+      "arithmetic_capacity_per_block": 10580,
+      "arithmetic_extrapolation": [
+        {
+          "utxos": 50000000,
+          "blocks": 4726,
+          "days_600s_blocks": 32.81944444444444
+        },
+        {
+          "utxos": 100000000,
+          "blocks": 9452,
+          "days_600s_blocks": 65.63888888888889
+        },
+        {
+          "utxos": 190000000,
+          "blocks": 17959,
+          "days_600s_blocks": 124.71527777777777
+        }
+      ]
+    }
+  ],
+  "seconds_per_block_assumption": 600,
+  "assumed_header_and_coinbase_reserve_bytes": 512,
+  "signature_source_key_reused_for_sampling": true
+}

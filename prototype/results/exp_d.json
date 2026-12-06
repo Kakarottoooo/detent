@@ -1,0 +1,84 @@
+{
+  "immediate_thefts": 9,
+  "forged_announces": 3,
+  "hidden_vault_attempts": [
+    "missing live signature",
+    "missing live signature",
+    "missing live signature"
+  ],
+  "cancellations": 3,
+  "alarm_height": 2,
+  "alarms_recorded": 3,
+  "statuses_after_alarms": {
+    "ml-dsa-44": "ACTIVE",
+    "slh-dsa-sha2-128s": "ACTIVE"
+  },
+  "unexposed_vaults_left_in_place": 3,
+  "policies": {
+    "single": {
+      "initial_value": 6000,
+      "wallets": 6,
+      "stolen": 2997,
+      "frozen": 0,
+      "safe_and_spendable": 3000,
+      "fees": 3,
+      "fractions_of_initial_value": {
+        "stolen": 0.4995,
+        "frozen": 0.0,
+        "safe_and_spendable": 0.5,
+        "fees": 0.0005
+      }
+    },
+    "hybrid-ec-lattice": {
+      "initial_value": 6000,
+      "wallets": 6,
+      "stolen": 2997,
+      "frozen": 0,
+      "safe_and_spendable": 3000,
+      "fees": 3,
+      "fractions_of_initial_value": {
+        "stolen": 0.4995,
+        "frozen": 0.0,
+        "safe_and_spendable": 0.5,
+        "fees": 0.0005
+      }
+    },
+    "hybrid-lattice-hash": {
+      "initial_value": 6000,
+      "wallets": 6,
+      "stolen": 2997,
+      "frozen": 0,
+      "safe_and_spendable": 3000,
+      "fees": 3,
+      "fractions_of_initial_value": {
+        "stolen": 0.4995,
+        "frozen": 0.0,
+        "safe_and_spendable": 0.5,
+        "fees": 0.0005
+      }
+    },
+    "ratchet_vault": {
+      "initial_value": 6000,
+      "wallets": 6,
+      "stolen": 0,
+      "frozen": 0,
+      "safe_and_spendable": 5994,
+      "fees": 6,
+      "fractions_of_initial_value": {
+        "stolen": 0.0,
+        "frozen": 0.0,
+        "safe_and_spendable": 0.999,
+        "fees": 0.001
+      }
+    }
+  },
+  "all_hot_and_cancel_control": {
+    "timely_tower_value_saved": 998,
+    "missed_tower_value_stolen": 998,
+    "missed_finalize_height": 4,
+    "cancel_key_redirect": "wrong destination",
+    "premature_finalize": "finalize immature",
+    "announce_fee_drain_attempt": "announce fee outside cap",
+    "announce_fee_cap": 10
+  }
+}

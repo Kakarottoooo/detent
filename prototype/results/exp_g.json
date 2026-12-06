@@ -1,0 +1,29 @@
+{
+  "activation": {
+    "common_genesis": true,
+    "upgraded_tip_height": 1,
+    "unchanged_legacy_tip_height": 0,
+    "unaware_legacy_tip_height": 1,
+    "legacy_rejects_upgrade": "unsupported protocol version",
+    "upgraded_rejects_legacy_block": "unauthorized upgrade manifest",
+    "new_algorithm_state": "ACTIVE"
+  },
+  "genesis_rule": {
+    "equal_rules_tips_match": true,
+    "both_honest_status": [
+      "BROKEN",
+      "BROKEN"
+    ],
+    "misdesigned_variant_status": "ACTIVE",
+    "honest_rejects_misdesigned_block": "wrong state commitment",
+    "misdesigned_rejects_honest_block": "wrong state commitment"
+  },
+  "reorg": {
+    "after_claim": "BROKEN",
+    "equal_height": "BROKEN",
+    "after_longer_fork": "ACTIVE",
+    "claim_recovered_in_mempool": true,
+    "after_rebroadcast": "BROKEN",
+    "re_inclusion_height": 3
+  }
+}

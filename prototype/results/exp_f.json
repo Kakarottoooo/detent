@@ -1,0 +1,47 @@
+{
+  "rejections": {
+    "migrate_trigger_inactive": "migration trigger inactive",
+    "migrate_wrong_destination": "wrong destination",
+    "migrate_excess_output_value": "fee outside cap",
+    "migrate_fee_above_cap": "fee outside cap",
+    "migrate_extra_inputs": "branch requires exactly one input",
+    "migrate_extra_outputs": "branch requires exactly one output",
+    "migrate_replay": "missing input",
+    "cancel_key_holder_redirect": "wrong destination",
+    "cancel_excess_output_value": "fee outside cap",
+    "cancel_fee_above_cap": "fee outside cap",
+    "cancel_extra_inputs": "branch requires exactly one input",
+    "cancel_extra_outputs": "branch requires exactly one output",
+    "cancel_without_live_key": "missing live signature",
+    "cancel_replay": "missing input"
+  },
+  "alarm_griefing_old_rule": {
+    "attacker_vaults": 3,
+    "cancel_heights": [
+      4,
+      5,
+      6
+    ],
+    "attacker_total_fees": 6,
+    "attacker_capital_before_fees": 3000,
+    "algorithms": {
+      "ml-dsa-44": "SUSPECT",
+      "slh-dsa-sha2-128s": "SUSPECT"
+    },
+    "suspect_victim_value_forced_to_cold": 990,
+    "suspect_victim_paid_migrate_fee": 10,
+    "broken_victim_value_in_original_vault": 1000,
+    "broken_trigger_verdict": "migration trigger inactive"
+  },
+  "alarm_griefing_default_rule": {
+    "attacker_vaults": 3,
+    "attacker_total_fees": 6,
+    "alarms_recorded": 3,
+    "algorithms": {
+      "ml-dsa-44": "ACTIVE",
+      "slh-dsa-sha2-128s": "ACTIVE"
+    },
+    "suspect_victim_verdict": "migration trigger inactive",
+    "broken_victim_verdict": "migration trigger inactive"
+  }
+}

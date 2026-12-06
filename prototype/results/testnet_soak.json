@@ -1,0 +1,163 @@
+{
+  "genesis": "3a5c57f2475a28e3bd7cd8b1e1dc582ab8e4cae15163995fd0aed326f751ca038e549719366d8c1f8683e821b4c2a8a0e5db4464ef4a0670d9897e2b5b571916",
+  "target_seconds": 1,
+  "window_blocks": 12,
+  "prefix_supply": 5120000300001,
+  "catch_up": {
+    "started_at": 0,
+    "confirmed_prefix_height": 1024,
+    "height_at_check": 1029,
+    "header_sync_blocks": 1029,
+    "batches": 12,
+    "seconds": 101.95299999997951
+  },
+  "discovered_neighbors_per_node": [
+    2,
+    2,
+    2
+  ],
+  "one_miner": {
+    "settled": {
+      "from_height": 1206,
+      "to_height": 1242,
+      "blocks": 36,
+      "mean_s": 1.18125,
+      "work_per_s": 34712.23985890653,
+      "targets": [
+        268407062925392,
+        920465421339508,
+        370947564799821,
+        488504220335473
+      ]
+    }
+  },
+  "two_miners": {
+    "first_second_miner_height": 1254,
+    "early": {
+      "from_height": 1253,
+      "to_height": 1265,
+      "blocks": 12,
+      "mean_s": 0.923,
+      "work_per_s": 53947.183098591544,
+      "targets": [
+        387472665675181,
+        349007197409972
+      ]
+    },
+    "settled": {
+      "from_height": 1277,
+      "to_height": 1313,
+      "blocks": 36,
+      "mean_s": 0.9531944444444443,
+      "work_per_s": 73509.42736412647,
+      "targets": [
+        293166045824376,
+        296151009200042,
+        220040199835630,
+        280711284026672
+      ]
+    },
+    "settled_samples": [
+      {
+        "from_height": 1277,
+        "to_height": 1313,
+        "blocks": 36,
+        "mean_s": 0.9531944444444443,
+        "work_per_s": 73509.42736412647,
+        "targets": [
+          293166045824376,
+          296151009200042,
+          220040199835630,
+          280711284026672
+        ]
+      }
+    ]
+  },
+  "after_removal": {
+    "early": {
+      "from_height": 1323,
+      "to_height": 1335,
+      "blocks": 12,
+      "mean_s": 1.1926666666666665,
+      "work_per_s": 55896.590273896036,
+      "targets": [
+        271958195806567,
+        291984208406868
+      ]
+    },
+    "settled": {
+      "from_height": 1347,
+      "to_height": 1383,
+      "blocks": 36,
+      "mean_s": 1.1646944444444445,
+      "work_per_s": 38662.93019151423,
+      "targets": [
+        517024401031725,
+        292635810983955,
+        531187203446967,
+        436297853013031
+      ]
+    },
+    "settled_samples": [
+      {
+        "from_height": 1347,
+        "to_height": 1383,
+        "blocks": 36,
+        "mean_s": 1.1646944444444445,
+        "work_per_s": 38662.93019151423,
+        "targets": [
+          517024401031725,
+          292635810983955,
+          531187203446967,
+          436297853013031
+        ]
+      }
+    ]
+  },
+  "budget": {
+    "normal_responses": 212,
+    "http_429": 28,
+    "honest_client_successes": 20
+  },
+  "cool_off": {
+    "invalid_blocks": 3,
+    "duplicates_exempt": 4,
+    "orphans_exempt": 4,
+    "http_status": 429
+  },
+  "mempool": {
+    "capacity_bytes": 1979,
+    "before_restart_bytes": 715,
+    "after_restart": 2,
+    "evicted": {
+      "fee": 20,
+      "bytes": 1622,
+      "txid": "0e13760d455bcdffe7383aadeb9776e5803bab5b92945d4b47eb983863ebd48a9078dd755f5fdcebe3e0ddc693b39caaf461dbfc203fe40ea6b673f6320ecaff"
+    },
+    "retained_fees": [
+      10,
+      100
+    ],
+    "retained_txids": [
+      "cb6eac14ecd6786b809906b556dab631e1f57ceacf238b93bec93ab3c0b556d11213f7824e3fc7722196c52e97800148516623feae66989f4b1d9da9cea74a0a",
+      "06c8127493a7b01e20cf00250d0d66c1934907397bdda70d163988ca90132910eab94ec84f2e09ec407355bf8442d8e7487ee1341a9e2dd19364ac322cd1ad79"
+    ],
+    "persisted_peers": 2
+  },
+  "final": {
+    "height": 1385,
+    "tip": "0001527cd0ae606bab35d3ee45293e847fff112ec79de06bbc524c4421b9e433852320633e3998d80252527126ebdb1105eb6d0b588db0e0f7d94942a60f7463",
+    "chain_work": 14621444,
+    "supply": {
+      "issued_supply": 6925000300001,
+      "held_supply": 6925000300001,
+      "dev_fund_received": 692500000000,
+      "canary_pool_total": 346250000000,
+      "unissued_remainder": 0
+    },
+    "nodes_agree": 3
+  },
+  "graceful_shutdown": "Python SIGBREAK over a child pipe",
+  "passed": true,
+  "elapsed_seconds": 349.703
+}

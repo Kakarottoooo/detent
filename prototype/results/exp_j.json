@@ -1,0 +1,159 @@
+{
+  "J1_offline_fifty_years": {
+    "breaks": [
+      {
+        "height": 10,
+        "family": "EC",
+        "algorithms": [
+          "ecdsa-secp256k1"
+        ]
+      },
+      {
+        "height": 20,
+        "family": "LATTICE",
+        "algorithms": [
+          "ml-dsa-44",
+          "ml-dsa-65"
+        ]
+      },
+      {
+        "height": 40,
+        "family": "HASH_SHA2",
+        "algorithms": [
+          "slh-dsa-sha2-128s",
+          "slh-dsa-sha2-192s"
+        ]
+      },
+      {
+        "height": 44,
+        "family": "HASH_KECCAK",
+        "algorithms": [
+          "slh-dsa-shake-128s",
+          "slh-dsa-shake-192s"
+        ]
+      },
+      {
+        "height": 48,
+        "family": "HASH_BLAKE2",
+        "algorithms": [
+          "lamport-blake2b"
+        ]
+      }
+    ],
+    "upgrade_height": 25,
+    "rotated_algorithms": [
+      "ml-dsa-87",
+      "slh-dsa-shake-256s"
+    ],
+    "relay_announce_height": 26,
+    "relay_finalize_height": 32,
+    "relay_min_broken": 1,
+    "owner_return_height": 50,
+    "authenticated_guardians": 3,
+    "owner_spend_height": 58,
+    "final_value_under_owner_control": 995,
+    "fees_paid": 5,
+    "rejections": {
+      "guardians_after_unwatched_break": "guardian trigger inactive",
+      "owner_own_branch_at_return": "branch frozen",
+      "control_hot": "branch frozen",
+      "control_cold": "branch frozen",
+      "veto_after_veto_family_broken": "veto unavailable"
+    },
+    "control_ratchet_vault": {
+      "outcome": "frozen",
+      "value": 1000
+    }
+  },
+  "J2_authentication": {
+    "random_tags_tried": 1000,
+    "random_tags_accepted": 0,
+    "failures_recorded": 1000,
+    "genuine_owner_after_noise_accepted": true,
+    "genuine_first_use_accepted": true,
+    "replayed_ticket_accepted": false,
+    "valid_tag_altered_message_accepted": false,
+    "forgery_bound_per_try": "(blocks+1)/(2^521-1)"
+  },
+  "J3_collusion": {
+    "five_of_five_before_trigger": "guardian trigger inactive",
+    "two_of_five_after_trigger": "guardian threshold not met",
+    "three_colluding_after_trigger": {
+      "owner_offline": {
+        "outcome": "stolen",
+        "value": 998
+      },
+      "owner_online_veto": {
+        "outcome": "returned_to_origin_lock",
+        "value": 998
+      }
+    }
+  },
+  "J4_secret_break_of_guardians": {
+    "broken_guardians": 3,
+    "families": [
+      "LATTICE",
+      "HASH_SHA2"
+    ],
+    "owner_offline": {
+      "outcome": "stolen",
+      "value": 998
+    },
+    "owner_online_veto": {
+      "outcome": "returned_to_origin_lock",
+      "value": 998
+    }
+  },
+  "J5_veto_key_griefing": {
+    "rounds": [
+      {
+        "value_before": 1000,
+        "value_after": 989,
+        "lost_to_fees": 11
+      },
+      {
+        "value_before": 989,
+        "value_after": 978,
+        "lost_to_fees": 11
+      },
+      {
+        "value_before": 978,
+        "value_after": 967,
+        "lost_to_fees": 11
+      }
+    ],
+    "veto_after_public_break": "veto unavailable",
+    "rescued_value": 965,
+    "total_lost": 35
+  },
+  "J6_shares": {
+    "threshold": 3,
+    "count": 5,
+    "two_shares_consistent_byte_values": 8192,
+    "bytes_checked": 32,
+    "refreshed_shares_all_changed": true,
+    "refreshed_recovers_secret": true,
+    "two_new_plus_one_old": "wrong value",
+    "handoff_committee": "4-of-7",
+    "handoff_recovers_secret": true,
+    "old_share_plus_three_new": "wrong value"
+  },
+  "J7_alarm_griefing_old_rule": {
+    "attacker_self_cancels": 3,
+    "attacker_total_fees": 6,
+    "guardian_statuses": {
+      "ml-dsa-65": "SUSPECT",
+      "slh-dsa-sha2-128s": "SUSPECT"
+    },
+    "honest_five_of_five_rescue": "guardian threshold not met"
+  },
+  "J7_alarm_griefing_default_rule": {
+    "attacker_self_cancels": 3,
+    "attacker_total_fees": 6,
+    "guardian_statuses": {
+      "ml-dsa-65": "ACTIVE",
+      "slh-dsa-sha2-128s": "ACTIVE"
+    },
+    "honest_five_of_five_rescue": "accepted"
+  }
+}

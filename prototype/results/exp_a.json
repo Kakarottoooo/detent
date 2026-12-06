@@ -1,0 +1,70 @@
+{
+  "claim_height": 1,
+  "transition_effective_height": 2,
+  "single_algorithm": "ml-dsa-44",
+  "claims": 2,
+  "same_block_thefts": 2,
+  "permissionless_migrations": 4,
+  "registry": {
+    "ml-dsa-44": "BROKEN",
+    "ml-dsa-65": "BROKEN"
+  },
+  "policies": {
+    "single": {
+      "initial_value": 4000,
+      "wallets": 4,
+      "stolen": 1998,
+      "frozen": 2000,
+      "safe_and_spendable": 0,
+      "fees": 2,
+      "fractions_of_initial_value": {
+        "stolen": 0.4995,
+        "frozen": 0.5,
+        "safe_and_spendable": 0.0,
+        "fees": 0.0005
+      }
+    },
+    "hybrid-ec-lattice": {
+      "initial_value": 4000,
+      "wallets": 4,
+      "stolen": 0,
+      "frozen": 4000,
+      "safe_and_spendable": 0,
+      "fees": 0,
+      "fractions_of_initial_value": {
+        "stolen": 0.0,
+        "frozen": 1.0,
+        "safe_and_spendable": 0.0,
+        "fees": 0.0
+      }
+    },
+    "hybrid-lattice-hash": {
+      "initial_value": 4000,
+      "wallets": 4,
+      "stolen": 0,
+      "frozen": 4000,
+      "safe_and_spendable": 0,
+      "fees": 0,
+      "fractions_of_initial_value": {
+        "stolen": 0.0,
+        "frozen": 1.0,
+        "safe_and_spendable": 0.0,
+        "fees": 0.0
+      }
+    },
+    "ratchet_vault": {
+      "initial_value": 4000,
+      "wallets": 4,
+      "stolen": 0,
+      "frozen": 0,
+      "safe_and_spendable": 3996,
+      "fees": 4,
+      "fractions_of_initial_value": {
+        "stolen": 0.0,
+        "frozen": 0.0,
+        "safe_and_spendable": 0.999,
+        "fees": 0.001
+      }
+    }
+  }
+}

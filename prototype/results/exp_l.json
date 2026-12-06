@@ -1,0 +1,261 @@
+{
+  "L1_theft_vs_watching": [
+    {
+      "watcher_positions_per_stage": 0,
+      "watcher_offline_first_window": false,
+      "outcome": "stolen",
+      "ended_at_stage": 0,
+      "stages_attacked": 1,
+      "algorithms_broken": [],
+      "thief_slot_preimages": 255,
+      "thief_hash_evaluations": 398862,
+      "final_value": null,
+      "blocks": 4
+    },
+    {
+      "watcher_positions_per_stage": 1,
+      "watcher_offline_first_window": false,
+      "outcome": "frozen",
+      "ended_at_stage": 2,
+      "stages_attacked": 3,
+      "algorithms_broken": [
+        "tripwire-toy16",
+        "tripwire-toy16b",
+        "tripwire-toy16c"
+      ],
+      "thief_slot_preimages": 766,
+      "thief_hash_evaluations": 1219185,
+      "final_value": 994,
+      "blocks": 6
+    },
+    {
+      "watcher_positions_per_stage": 2,
+      "watcher_offline_first_window": false,
+      "outcome": "frozen",
+      "ended_at_stage": 2,
+      "stages_attacked": 3,
+      "algorithms_broken": [
+        "tripwire-toy16",
+        "tripwire-toy16b",
+        "tripwire-toy16c"
+      ],
+      "thief_slot_preimages": 763,
+      "thief_hash_evaluations": 1080875,
+      "final_value": 994,
+      "blocks": 6
+    },
+    {
+      "watcher_positions_per_stage": 8,
+      "watcher_offline_first_window": false,
+      "outcome": "frozen",
+      "ended_at_stage": 2,
+      "stages_attacked": 3,
+      "algorithms_broken": [
+        "tripwire-toy16",
+        "tripwire-toy16b",
+        "tripwire-toy16c"
+      ],
+      "thief_slot_preimages": 764,
+      "thief_hash_evaluations": 1342821,
+      "final_value": 994,
+      "blocks": 6
+    },
+    {
+      "watcher_positions_per_stage": 2,
+      "watcher_offline_first_window": true,
+      "outcome": "stolen",
+      "ended_at_stage": 0,
+      "stages_attacked": 1,
+      "algorithms_broken": [],
+      "thief_slot_preimages": 255,
+      "thief_hash_evaluations": 441158,
+      "final_value": null,
+      "blocks": 4
+    }
+  ],
+  "L2_exposure": {
+    "rows": [
+      {
+        "p": 0.01,
+        "seeds": 30,
+        "coins": 200,
+        "delay": 3,
+        "stolen_mean": 79.33333333333333,
+        "stolen_min": 5,
+        "stolen_max": 200,
+        "expected_uncapped": 98.01,
+        "expected_exact_n": 84.88,
+        "runs_never_caught": 1,
+        "contested_mean": 0.9666666666666667,
+        "attacked_mean": 82.23333333333333,
+        "pending_voided_mean": 1.9333333333333333,
+        "idle_migrated_mean": 117.76666666666667,
+        "coins_not_stolen_end_on_stage_1": true,
+        "next_announce_after_break": [
+          "tripwire unavailable"
+        ],
+        "watched_mean": 1.9666666666666666
+      },
+      {
+        "p": 0.05,
+        "seeds": 30,
+        "coins": 200,
+        "delay": 3,
+        "stolen_mean": 14.6,
+        "stolen_min": 0,
+        "stolen_max": 48,
+        "expected_uncapped": 18.05,
+        "expected_exact_n": 18.049,
+        "runs_never_caught": 0,
+        "contested_mean": 0.9,
+        "attacked_mean": 17.5,
+        "pending_voided_mean": 1.9,
+        "idle_migrated_mean": 182.5,
+        "coins_not_stolen_end_on_stage_1": true,
+        "next_announce_after_break": [
+          "tripwire unavailable"
+        ],
+        "watched_mean": 11.066666666666666
+      },
+      {
+        "p": 0.2,
+        "seeds": 30,
+        "coins": 200,
+        "delay": 3,
+        "stolen_mean": 2.5,
+        "stolen_min": 0,
+        "stolen_max": 11,
+        "expected_uncapped": 3.2,
+        "expected_exact_n": 3.2,
+        "runs_never_caught": 0,
+        "contested_mean": 0.8333333333333334,
+        "attacked_mean": 5.333333333333333,
+        "pending_voided_mean": 1.8333333333333333,
+        "idle_migrated_mean": 194.66666666666666,
+        "coins_not_stolen_end_on_stage_1": true,
+        "next_announce_after_break": [
+          "tripwire unavailable"
+        ],
+        "watched_mean": 41.06666666666667
+      },
+      {
+        "p": 0.5,
+        "seeds": 30,
+        "coins": 200,
+        "delay": 3,
+        "stolen_mean": 0.4666666666666667,
+        "stolen_min": 0,
+        "stolen_max": 4,
+        "expected_uncapped": 0.5,
+        "expected_exact_n": 0.5,
+        "runs_never_caught": 0,
+        "contested_mean": 0.5666666666666667,
+        "attacked_mean": 3.033333333333333,
+        "pending_voided_mean": 1.5666666666666667,
+        "idle_migrated_mean": 196.96666666666667,
+        "coins_not_stolen_end_on_stage_1": true,
+        "next_announce_after_break": [
+          "tripwire unavailable"
+        ],
+        "watched_mean": 102.03333333333333
+      }
+    ],
+    "hash_evaluations_to_invert_toy16": 801635,
+    "formula": "Coins stolen before the first veto, one announce per block. Coin m (0-based, in attack\n    order) is announced at height a+m and finalizes at a+m+delay; the first watched coin J is\n    vetoed at a+J+1, and its algorithm is BROKEN at the end of that block. So coin m is stolen iff\n    m <= J+1-delay, i.e. max(0, J-delay+2) coins. With J geometric (each coin watched with\n    probability p) and no cap: E = (1-p)^(delay-2) * (1-p)/p. Exact with n coins (all stolen if\n    none is watched) is the second value."
+  },
+  "L3_griefing": {
+    "toy": {
+      "honest_spends_wasted": 3,
+      "rounds": [
+        {
+          "stage": 0,
+          "algorithm": "tripwire-toy16",
+          "second_preimage_tries": 23393
+        },
+        {
+          "stage": 1,
+          "algorithm": "tripwire-toy16b",
+          "second_preimage_tries": 30461
+        },
+        {
+          "stage": 2,
+          "algorithm": "tripwire-toy16c",
+          "second_preimage_tries": 2001
+        }
+      ],
+      "final": "frozen",
+      "final_value": 994,
+      "hash_evaluations": 55855,
+      "algorithms_broken": [
+        "tripwire-toy16",
+        "tripwire-toy16b",
+        "tripwire-toy16c"
+      ],
+      "spend_attempts_after": [
+        "coin frozen",
+        "coin frozen"
+      ]
+    },
+    "bounded_control": {
+      "algorithm": "tripwire-sha256",
+      "watcher_with_all_256_positions_evidence": "none",
+      "veto_without_evidence": "invalid veto evidence",
+      "honest_spend": "finalized",
+      "status": "ACTIVE"
+    }
+  },
+  "L4_sizes": {
+    "tripwire_sha256": {
+      "public_key": 16384,
+      "secret_key": 32768,
+      "signature": 16384
+    },
+    "wired_announce_tx": 39066,
+    "legacy_ratchet_announce_tx": 12260,
+    "pending_coin_wired": 19187,
+    "pending_coin_legacy": 386,
+    "wired_coin_output": 150,
+    "legacy_coin_output": 80,
+    "veto_tx": {
+      "voided_no_evidence": 17095,
+      "slot_collision": 17315,
+      "equivocation": 56180,
+      "opening_collision": 37140
+    },
+    "accepted": {
+      "voided_no_evidence": "invalid veto evidence"
+    }
+  },
+  "L5_txid_preemption": {
+    "suite": "toy16 (16-bit txids)",
+    "before_fix": {
+      "source": "round-1 code (txid-keyed wired exits), scratch run of the same attack, not re-run here",
+      "distinct_veto_cancel_txids": 22,
+      "blockers_mined": 22,
+      "txid_tries": 1262359,
+      "seconds": 83.3,
+      "every_veto_variant": "duplicate transaction id",
+      "outcome": "thief finalize mined: stolen"
+    },
+    "after_fix": {
+      "distinct_veto_cancel_txids": 22,
+      "blockers_mined": 22,
+      "txid_tries": 1794337,
+      "veto_txid_already_confirmed": true,
+      "veto": "accepted",
+      "evidence": "SlotCollision",
+      "coin_at_next_stage": true,
+      "thief_finalize_after_maturity": "missing input",
+      "honest_announce_squatted_same_block": true,
+      "announce_txid_tries": 1805,
+      "honest_finalize_squatted_then_landed": true,
+      "finalize_txid_tries": 7072
+    },
+    "seconds": 130.8
+  },
+  "seconds": {
+    "L1": 4.1,
+    "L2": 255.1,
+    "total": 390.8
+  }
+}

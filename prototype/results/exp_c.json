@@ -1,0 +1,54 @@
+{
+  "breaks": [
+    {
+      "height": 10,
+      "family": "EC",
+      "claims": 1
+    },
+    {
+      "height": 20,
+      "family": "LATTICE",
+      "claims": 2
+    },
+    {
+      "height": 30,
+      "family": "HASH_SHA2",
+      "claims": 2
+    }
+  ],
+  "upgrade_height": 40,
+  "new_algorithms": [
+    "ml-dsa-87",
+    "slh-dsa-shake-256s"
+  ],
+  "user_return_height": 50,
+  "user_spend_height": 51,
+  "relocked_value": 999,
+  "surviving_used_algorithms": [
+    "slh-dsa-shake-192s",
+    "lamport-blake2b"
+  ],
+  "new_lock_spend_preflight": "accepted",
+  "public_negative_frozen_value": 1000,
+  "public_negative_reason": "branch frozen",
+  "secret_negative_stolen_value": 999,
+  "secret_negative_fee": 1,
+  "negative_cases_public_keys_published": true,
+  "user_outcomes": {
+    "vault_owner": {
+      "outcome": "safe_and_spendable",
+      "value": 999,
+      "reason": "surviving cold keys authorize a new-family lock"
+    },
+    "all_families_publicly_broken": {
+      "outcome": "frozen",
+      "value": 1000,
+      "reason": "branch frozen"
+    },
+    "all_families_secretly_broken": {
+      "outcome": "stolen",
+      "value": 999,
+      "reason": "published keys and all oracle capabilities"
+    }
+  }
+}

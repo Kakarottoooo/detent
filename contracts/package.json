@@ -1,0 +1,17 @@
+{
+  "name": "detent-ratchet-vault-contracts",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Ratchet Vault v0: post-quantum-ready vault contracts (research, NOT audited, local Hardhat only)",
+  "license": "UNLICENSED",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "canaries": "hardhat run scripts/print-canaries.js",
+    "deploy:local": "hardhat run scripts/deploy-local.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "5.0.0",
+    "hardhat": "2.30.0"
+  }
+}

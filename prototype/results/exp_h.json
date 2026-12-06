@@ -1,0 +1,272 @@
+{
+  "backup": {
+    "threshold": 3,
+    "share_count": 5,
+    "leaked_shares": 2,
+    "compatible_secret_byte_values": 256,
+    "recovery_rejection": "insufficient or invalid shares",
+    "nonadjacent_threshold_shares_reconstructed": true
+  },
+  "modes": {
+    "one_family": {
+      "wallets": 16,
+      "direct_thefts": 4,
+      "forged_announces": 0,
+      "watchtower_cancellations": 0,
+      "rejected_forgery_attempts": 12,
+      "policies": {
+        "single": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 3996,
+          "frozen": 0,
+          "safe_and_spendable": 0,
+          "fees": 4,
+          "fractions_of_initial_value": {
+            "stolen": 0.999,
+            "frozen": 0.0,
+            "safe_and_spendable": 0.0,
+            "fees": 0.001
+          }
+        },
+        "hybrid-ec-lattice": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 0,
+          "frozen": 0,
+          "safe_and_spendable": 4000,
+          "fees": 0,
+          "fractions_of_initial_value": {
+            "stolen": 0.0,
+            "frozen": 0.0,
+            "safe_and_spendable": 1.0,
+            "fees": 0.0
+          }
+        },
+        "hybrid-lattice-hash": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 0,
+          "frozen": 0,
+          "safe_and_spendable": 4000,
+          "fees": 0,
+          "fractions_of_initial_value": {
+            "stolen": 0.0,
+            "frozen": 0.0,
+            "safe_and_spendable": 1.0,
+            "fees": 0.0
+          }
+        },
+        "ratchet_vault": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 0,
+          "frozen": 0,
+          "safe_and_spendable": 4000,
+          "fees": 0,
+          "fractions_of_initial_value": {
+            "stolen": 0.0,
+            "frozen": 0.0,
+            "safe_and_spendable": 1.0,
+            "fees": 0.0
+          }
+        }
+      }
+    },
+    "hot_wallet": {
+      "wallets": 16,
+      "direct_thefts": 12,
+      "forged_announces": 4,
+      "watchtower_cancellations": 4,
+      "rejected_forgery_attempts": 0,
+      "policies": {
+        "single": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 3996,
+          "frozen": 0,
+          "safe_and_spendable": 0,
+          "fees": 4,
+          "fractions_of_initial_value": {
+            "stolen": 0.999,
+            "frozen": 0.0,
+            "safe_and_spendable": 0.0,
+            "fees": 0.001
+          }
+        },
+        "hybrid-ec-lattice": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 3996,
+          "frozen": 0,
+          "safe_and_spendable": 0,
+          "fees": 4,
+          "fractions_of_initial_value": {
+            "stolen": 0.999,
+            "frozen": 0.0,
+            "safe_and_spendable": 0.0,
+            "fees": 0.001
+          }
+        },
+        "hybrid-lattice-hash": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 3996,
+          "frozen": 0,
+          "safe_and_spendable": 0,
+          "fees": 4,
+          "fractions_of_initial_value": {
+            "stolen": 0.999,
+            "frozen": 0.0,
+            "safe_and_spendable": 0.0,
+            "fees": 0.001
+          }
+        },
+        "ratchet_vault": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 0,
+          "frozen": 0,
+          "safe_and_spendable": 3992,
+          "fees": 8,
+          "fractions_of_initial_value": {
+            "stolen": 0.0,
+            "frozen": 0.0,
+            "safe_and_spendable": 0.998,
+            "fees": 0.002
+          }
+        }
+      }
+    },
+    "backup_shares_only": {
+      "wallets": 16,
+      "direct_thefts": 0,
+      "forged_announces": 0,
+      "watchtower_cancellations": 0,
+      "rejected_forgery_attempts": 0,
+      "policies": {
+        "single": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 0,
+          "frozen": 0,
+          "safe_and_spendable": 4000,
+          "fees": 0,
+          "fractions_of_initial_value": {
+            "stolen": 0.0,
+            "frozen": 0.0,
+            "safe_and_spendable": 1.0,
+            "fees": 0.0
+          }
+        },
+        "hybrid-ec-lattice": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 0,
+          "frozen": 0,
+          "safe_and_spendable": 4000,
+          "fees": 0,
+          "fractions_of_initial_value": {
+            "stolen": 0.0,
+            "frozen": 0.0,
+            "safe_and_spendable": 1.0,
+            "fees": 0.0
+          }
+        },
+        "hybrid-lattice-hash": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 0,
+          "frozen": 0,
+          "safe_and_spendable": 4000,
+          "fees": 0,
+          "fractions_of_initial_value": {
+            "stolen": 0.0,
+            "frozen": 0.0,
+            "safe_and_spendable": 1.0,
+            "fees": 0.0
+          }
+        },
+        "ratchet_vault": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 0,
+          "frozen": 0,
+          "safe_and_spendable": 4000,
+          "fees": 0,
+          "fractions_of_initial_value": {
+            "stolen": 0.0,
+            "frozen": 0.0,
+            "safe_and_spendable": 1.0,
+            "fees": 0.0
+          }
+        }
+      }
+    },
+    "all_material": {
+      "wallets": 16,
+      "direct_thefts": 16,
+      "forged_announces": 0,
+      "watchtower_cancellations": 0,
+      "rejected_forgery_attempts": 0,
+      "policies": {
+        "single": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 3996,
+          "frozen": 0,
+          "safe_and_spendable": 0,
+          "fees": 4,
+          "fractions_of_initial_value": {
+            "stolen": 0.999,
+            "frozen": 0.0,
+            "safe_and_spendable": 0.0,
+            "fees": 0.001
+          }
+        },
+        "hybrid-ec-lattice": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 3996,
+          "frozen": 0,
+          "safe_and_spendable": 0,
+          "fees": 4,
+          "fractions_of_initial_value": {
+            "stolen": 0.999,
+            "frozen": 0.0,
+            "safe_and_spendable": 0.0,
+            "fees": 0.001
+          }
+        },
+        "hybrid-lattice-hash": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 3996,
+          "frozen": 0,
+          "safe_and_spendable": 0,
+          "fees": 4,
+          "fractions_of_initial_value": {
+            "stolen": 0.999,
+            "frozen": 0.0,
+            "safe_and_spendable": 0.0,
+            "fees": 0.001
+          }
+        },
+        "ratchet_vault": {
+          "initial_value": 4000,
+          "wallets": 4,
+          "stolen": 3996,
+          "frozen": 0,
+          "safe_and_spendable": 0,
+          "fees": 4,
+          "fractions_of_initial_value": {
+            "stolen": 0.999,
+            "frozen": 0.0,
+            "safe_and_spendable": 0.0,
+            "fees": 0.001
+          }
+        }
+      }
+    }
+  }
+}

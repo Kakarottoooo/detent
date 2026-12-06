@@ -1,0 +1,196 @@
+{
+  "params": {
+    "halving_interval": 12,
+    "subsidy": 5000000000,
+    "tail_subsidy": 50000000,
+    "dev_fund_bps": 1000,
+    "dev_fund_blocks": 12,
+    "canary_pool_bps": 500,
+    "canary_weights": {
+      "ecdsa-secp256k1": 1,
+      "ml-dsa-44": 2
+    }
+  },
+  "eras": [
+    {
+      "era": 1,
+      "per_block_coins": 50.0,
+      "issued": 60000000000,
+      "miner": 51000000000,
+      "dev": 6000000000,
+      "pool_gross": 3000000000,
+      "pool_not_issued": 12,
+      "fees": 0,
+      "pool_balance_at_era_end": {
+        "ecdsa-secp256k1": 999999996,
+        "ml-dsa-44": 1999999992
+      }
+    },
+    {
+      "era": 2,
+      "per_block_coins": 25.0,
+      "issued": 30000000000,
+      "miner": 28500000000,
+      "dev": 0,
+      "pool_gross": 1500000000,
+      "pool_not_issued": 12,
+      "fees": 0,
+      "pool_balance_at_era_end": {
+        "ecdsa-secp256k1": 1499999988,
+        "ml-dsa-44": 2999999988
+      }
+    },
+    {
+      "era": 3,
+      "per_block_coins": 12.5,
+      "issued": 15000000000,
+      "miner": 14250000000,
+      "dev": 0,
+      "pool_gross": 750000000,
+      "pool_not_issued": 7,
+      "fees": 10,
+      "pool_balance_at_era_end": {
+        "ml-dsa-44": 3604166650
+      }
+    },
+    {
+      "era": 4,
+      "per_block_coins": 6.25,
+      "issued": 7500000000,
+      "miner": 7125000000,
+      "dev": 0,
+      "pool_gross": 375000000,
+      "pool_not_issued": 0,
+      "fees": 0,
+      "pool_balance_at_era_end": {
+        "ml-dsa-44": 3979166650
+      }
+    },
+    {
+      "era": 5,
+      "per_block_coins": 3.125,
+      "issued": 3750000000,
+      "miner": 3562500000,
+      "dev": 0,
+      "pool_gross": 187500000,
+      "pool_not_issued": 0,
+      "fees": 0,
+      "pool_balance_at_era_end": {
+        "ml-dsa-44": 4166666650
+      }
+    },
+    {
+      "era": 6,
+      "per_block_coins": 1.5625,
+      "issued": 1875000000,
+      "miner": 1781250000,
+      "dev": 0,
+      "pool_gross": 93750000,
+      "pool_not_issued": 0,
+      "fees": 0,
+      "pool_balance_at_era_end": {
+        "ml-dsa-44": 4260416650
+      }
+    },
+    {
+      "era": 7,
+      "per_block_coins": 0.78125,
+      "issued": 937500000,
+      "miner": 890625000,
+      "dev": 0,
+      "pool_gross": 46875000,
+      "pool_not_issued": 0,
+      "fees": 0,
+      "pool_balance_at_era_end": {
+        "ml-dsa-44": 4307291650
+      }
+    },
+    {
+      "era": 8,
+      "per_block_coins": 0.5,
+      "issued": 600000000,
+      "miner": 570000000,
+      "dev": 0,
+      "pool_gross": 30000000,
+      "pool_not_issued": 0,
+      "fees": 0,
+      "pool_balance_at_era_end": {
+        "ml-dsa-44": 4337291650
+      }
+    },
+    {
+      "era": 9,
+      "per_block_coins": 0.5,
+      "issued": 600000000,
+      "miner": 570000000,
+      "dev": 0,
+      "pool_gross": 30000000,
+      "pool_not_issued": 0,
+      "fees": 0,
+      "pool_balance_at_era_end": {
+        "ml-dsa-44": 4367291650
+      }
+    }
+  ],
+  "dev_fund_coinbase_outputs_by_height": {
+    "11": 2,
+    "12": 2,
+    "13": 1
+  },
+  "forged_coinbases_rejected_by_peer": {
+    "height": 5,
+    "dev_amount_plus_one": "wrong dev fund output",
+    "dev_wrong_lock": "wrong dev fund output",
+    "dev_missing_miner_keeps_it": "wrong dev fund output",
+    "miner_keeps_pool_share": "wrong coinbase subsidy or canary allocation"
+  },
+  "dev_output_after_period_rejected": {
+    "height": 13,
+    "rejection": "wrong coinbase subsidy or canary allocation"
+  },
+  "claim": {
+    "height": 30,
+    "canary_coin": 1,
+    "pool_before": {
+      "ecdsa-secp256k1": 1604166653,
+      "ml-dsa-44": 3208333318
+    },
+    "claimer_received": 1604166644,
+    "miner_take_from_claim": 10
+  },
+  "lattice_pool": {
+    "at_claim": 3270833318,
+    "at_end": 4367291650
+  },
+  "reorg_across_claim": {
+    "fork_point_height": 29,
+    "fork_length": 2,
+    "ec_pool_before_claim": 1604166653,
+    "ec_pool_after_reorg": 1645833319,
+    "ec_status_after_reorg": "ACTIVE",
+    "claim_back_in_mempool": true,
+    "payout_coin_after_reorg": "absent",
+    "reincluded_height": 32
+  },
+  "immediate_vs_delayed_inclusion": {
+    "immediate": {
+      "height": 30,
+      "claimer_received": 1604166644,
+      "miner_take": 10
+    },
+    "delayed_2_blocks": {
+      "height": 32,
+      "claimer_received": 1645833310,
+      "miner_take": 10
+    },
+    "pool_growth_while_waiting": 41666666,
+    "growth_to_claimer": 41666666,
+    "growth_to_miner": 0
+  },
+  "supply": {
+    "checked_heights": 108,
+    "final_held": 120262499971,
+    "pool_not_issued_total": 31,
+    "invariant": "held == issued"
+  }
+}

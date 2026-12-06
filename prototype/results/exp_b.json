@@ -1,0 +1,87 @@
+{
+  "single_algorithm": "ecdsa-secp256k1",
+  "events": [
+    {
+      "family": "EC",
+      "claim_height": 5,
+      "claims": 1,
+      "rotated_online_before_claim": 4,
+      "same_block_thefts": 1,
+      "offline_vaults_migrated_by_third_party": 0
+    },
+    {
+      "family": "LATTICE",
+      "claim_height": 16,
+      "claims": 2,
+      "rotated_online_before_claim": 4,
+      "same_block_thefts": 0,
+      "offline_vaults_migrated_by_third_party": 2
+    },
+    {
+      "family": "HASH_SHA2",
+      "claim_height": 18,
+      "claims": 2,
+      "rotated_online_before_claim": 0,
+      "same_block_thefts": 0,
+      "offline_vaults_migrated_by_third_party": 0
+    }
+  ],
+  "policies": {
+    "single": {
+      "initial_value": 4000,
+      "wallets": 4,
+      "stolen": 999,
+      "frozen": 1000,
+      "safe_and_spendable": 1998,
+      "fees": 3,
+      "fractions_of_initial_value": {
+        "stolen": 0.24975,
+        "frozen": 0.25,
+        "safe_and_spendable": 0.4995,
+        "fees": 0.00075
+      }
+    },
+    "hybrid-ec-lattice": {
+      "initial_value": 4000,
+      "wallets": 4,
+      "stolen": 0,
+      "frozen": 2000,
+      "safe_and_spendable": 1998,
+      "fees": 2,
+      "fractions_of_initial_value": {
+        "stolen": 0.0,
+        "frozen": 0.5,
+        "safe_and_spendable": 0.4995,
+        "fees": 0.0005
+      }
+    },
+    "hybrid-lattice-hash": {
+      "initial_value": 4000,
+      "wallets": 4,
+      "stolen": 0,
+      "frozen": 2000,
+      "safe_and_spendable": 1998,
+      "fees": 2,
+      "fractions_of_initial_value": {
+        "stolen": 0.0,
+        "frozen": 0.5,
+        "safe_and_spendable": 0.4995,
+        "fees": 0.0005
+      }
+    },
+    "ratchet_vault": {
+      "initial_value": 4000,
+      "wallets": 4,
+      "stolen": 0,
+      "frozen": 0,
+      "safe_and_spendable": 3994,
+      "fees": 6,
+      "fractions_of_initial_value": {
+        "stolen": 0.0,
+        "frozen": 0.0,
+        "safe_and_spendable": 0.9985,
+        "fees": 0.0015
+      }
+    }
+  }
+}
