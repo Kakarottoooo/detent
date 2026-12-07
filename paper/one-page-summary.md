@@ -1,6 +1,6 @@
 # Detent / Tripwire Vault: one-page summary for reviewers
 
-*Research draft with a prototype. Nothing is deployed and nothing is for sale. Contact: issues on the repository linked below. 2026-12-06.*
+*Research draft with a prototype. Nothing is deployed and nothing is for sale. Ziwei, gzw19914760905@outlook.com, 2026-12-06.*
 
 ## The question
 

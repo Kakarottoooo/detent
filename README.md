@@ -84,7 +84,7 @@ The paper lists fifteen flaws we found in our own rules (Section 9) and the limi
 
 ## Feedback
 
-Please open an issue. The questions I most want answered:
+Please open an issue or write to gzw19914760905@outlook.com. The questions I most want answered:
 
 1. Is T7 already in the literature?
 2. Is the evidence argument (paper Section 7.3 and `formal/E.md`) sound?

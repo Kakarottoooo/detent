@@ -2,7 +2,7 @@
 
 ### A Design Study with a Prototype
 
-*Anonymous draft. Tripwire revision, 2026-12-05. The draft includes Experiment L and the existing local three-process network run. The literature TODO records the remaining reading and verification before circulation.*
+*Ziwei (gzw19914760905@outlook.com). Draft, Tripwire revision, 2026-12-06. The draft includes Experiment L and the existing local three-process network run. The literature TODO records the remaining reading and verification before circulation.*
 
 ---
 
